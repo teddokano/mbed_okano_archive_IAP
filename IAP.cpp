@@ -63,6 +63,22 @@ enum command_code
         };
 
 
+/** Reinvoke ISP
+ *
+ *  @return    error code
+ */
+
+int IAP::reinvoke_isp( void ) {
+    __disable_irq();
+    
+    IAP_command[ 0 ]    = IAPCommand_Reinvoke_ISP;
+    
+    iap_entry( IAP_command, IAP_result );
+    
+    return ( (int)IAP_result[ 0 ] );
+}
+
+
 /** Read part identification number
  *
  *  @return    device ID
