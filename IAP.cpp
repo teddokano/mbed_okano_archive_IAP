@@ -101,13 +101,13 @@ int IAP::read_ID( void ) {
  *  @see       read_ID()
  */
 
-int IAP::read_serial( void ) {
+int *IAP::read_serial( void ) {
     IAP_command[ 0 ]    = IAPCommand_Read_device_serial_number;
     
     iap_entry( IAP_command, IAP_result );
     
     //  return ( (int)IAP_result[ 0 ] );
-    return ( (int)IAP_result[ 1 ] );    //  to return the number itself (this command always returns CMD_SUCCESS)
+    return ( (int *)&IAP_result[ 1 ] );    //  to return the number itself (this command always returns CMD_SUCCESS)
 }
 
 

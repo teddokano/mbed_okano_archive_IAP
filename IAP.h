@@ -258,7 +258,7 @@ public:
     IAP() : iap_entry( reinterpret_cast<IAP_call>(IAP_LOCATION) ), cclk_kHz( SystemCoreClock / 1000 ) {}
     int reinvoke_isp( void );
     int read_ID( void );
-    int read_serial( void );
+    int *read_serial( void );
     int blank_check( int start, int end );
     int erase( int start, int end );
     int prepare( int start, int end );
