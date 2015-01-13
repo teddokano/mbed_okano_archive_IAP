@@ -23,6 +23,7 @@
  *        revision 2.1  26-Nov-2012   EEPROM access code imported from Suga koubou san's (http://mbed.org/users/okini3939/) library
  *                                            http://mbed.org/users/okini3939/code/M0_EEPROM_test/
  *        revision 3.0  09-Jan-2014   LPC812 and LPC824 support added
+ *        revision 3.1  13-Jan-2014   LPC1114 support added
  */
 
 #include    "mbed.h"
