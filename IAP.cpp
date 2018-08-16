@@ -220,6 +220,8 @@ int IAP::erase_page( int start, int end )
     return ( (int)IAP_result[ 0 ] );
 }
 
+#pragma diag_suppress 1293  //  suppressing warning of "assignment in condition"
+
 int IAP::write_page( char *source_addr, int target_page )
 {
     int     r;
